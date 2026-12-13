@@ -11,6 +11,7 @@
 - [技術記事](articles/index.md)
 - [Etudes for Python](https://hayaosuzuki.github.io/etudes-for-python/)
 - [Exercise for Python Distilled](https://hayaosuzuki.github.io/exercise-for-python-distilled/)
+- [今日のニュース](https://hayaosuzuki.github.io/the-back-of-a-flyer/)
 
 ## リンク
 
